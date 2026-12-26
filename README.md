@@ -41,10 +41,15 @@ Real answers from the server, shortened (`...`). Results change as the data chan
 ```json
 {"error_codes": [{"brand": "LG", "appliance": "washer", "code": "OE",
   "meaning": "The washer is not draining, or draining too slowly",
-  "safety_warning": "With this code there is usually water still standing in the drum, and after a hot wash it can scald: let it cool first. Do not force the door while water is inside. ...",
+  "safety_warning": "Stop if it smells of burning or you feel an electric shock or tingle. ... With this code there is usually water still standing in the drum, and after a hot wash it can scald: let it cool first. ...",
+  "safe_checks": ["Check that the drain hose is not kinked, pinched or clogged.",
+    "Check that the end of the drain hose is not placed too high.", "..."],
+  "call_technician_when": ["Contact service if the code returns after the hose and filter are clear."],
   "url": "https://repairbot.org/lg/washer/oe/?utm_source=repairbot_mcp&utm_medium=repair_help",
   "basis": "AI-extracted from appliance manuals; ... not checked by a person. Your model may differ."}, "..."]}
 ```
+
+`safe_checks` is left empty on purpose for codes where the answer is "close the tap" or "call a technician" (leak protection, gas, microwaves). Always show `safety_warning` first.
 
 **"Washing machine not draining, no code."** `repair_help {"appliance":"washing machine","problem":"not draining"}`
 

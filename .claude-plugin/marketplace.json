@@ -1,0 +1,14 @@
+{
+  "name": "repairbot",
+  "owner": {
+    "name": "ProductGuru",
+    "email": "support@myproduct.guru"
+  },
+  "plugins": [
+    {
+      "name": "repairbot",
+      "source": "./",
+      "description": "Broken appliance? Look up the error code, the checks the maker's manual gives, the maker's own manual, an EU repair shop and official recalls. Read-only, no account."
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "repairbot",
+  "description": "Broken appliance? Look up the error code, the checks the maker's manual gives, the maker's own manual, an EU repair shop and official recalls. Read-only, no account.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ProductGuru",
+    "email": "support@myproduct.guru"
+  },
+  "homepage": "https://repairbot.org",
+  "repository": "https://github.com/PROGU223/repairbot-mcp",
+  "license": "MIT",
+  "keywords": [
+    "appliance repair",
+    "error codes",
+    "washing machine",
+    "dishwasher",
+    "dryer",
+    "oven",
+    "fridge",
+    "user manual",
+    "repair shop",
+    "right to repair"
+  ],
+  "logo": "assets/logo-512.png"
+}

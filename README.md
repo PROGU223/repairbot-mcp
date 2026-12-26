@@ -6,7 +6,11 @@ RepairBot by [ProductGuru](https://myproduct.guru) is a read-only MCP server for
 
 **Endpoint:** `https://repairbot.org/mcp` (Streamable HTTP, no key, no account)
 
-This server is hosted by ProductGuru. **The server code is not open source.** This repository holds only the documentation and the configuration needed to connect.
+This server is hosted by ProductGuru. **The server code is not open source.** This repository holds only the documentation, a skill and the configuration needed to connect.
+
+## RepairBot or ProductGuru?
+
+Two servers for two moments. Use **RepairBot** when an appliance is broken: codes, symptoms, manuals, repair shops. Use [ProductGuru](https://github.com/PROGU223/productguru-mcp) when you have a barcode and want to know what the product is and whether it was recalled.
 
 ## Tools
 
@@ -37,8 +41,6 @@ Real answers from the server, shortened (`...`). Results change as the data chan
 ```json
 {"error_codes": [{"brand": "LG", "appliance": "washer", "code": "OE",
   "meaning": "The washer is not draining, or draining too slowly",
-  "safe_checks": ["Check that the drain hose is not kinked, pinched or clogged.",
-    "Check that the end of the drain hose is not placed too high.", "..."],
   "safety_warning": "With this code there is usually water still standing in the drum, and after a hot wash it can scald: let it cool first. Do not force the door while water is inside. ...",
   "url": "https://repairbot.org/lg/washer/oe/?utm_source=repairbot_mcp&utm_medium=repair_help",
   "basis": "AI-extracted from appliance manuals; ... not checked by a person. Your model may differ."}, "..."]}
@@ -89,6 +91,22 @@ Run **MCP: Add Server** from the Command Palette and choose HTTP, or add to `.mc
 ```json
 {"mcpServers": {"repairbot": {"type": "http", "url": "https://repairbot.org/mcp", "tools": ["*"]}}}
 ```
+
+### Claude Code
+As a plugin (server and a safety-first skill):
+
+```
+/plugin marketplace add PROGU223/repairbot-mcp
+/plugin install repairbot@repairbot
+```
+
+Or only the server: `claude mcp add --transport http repairbot https://repairbot.org/mcp`
+
+### Gemini CLI
+`gemini extensions install https://github.com/PROGU223/repairbot-mcp`
+
+### Cline
+See [`llms-install.md`](llms-install.md).
 
 ## Privacy
 

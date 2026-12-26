@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "repairbot": {
+      "type": "http",
+      "url": "https://repairbot.org/mcp"
+    }
+  }
+}

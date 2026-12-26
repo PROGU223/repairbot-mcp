@@ -2,9 +2,10 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.repairbot/repairbot",
   "title": "RepairBot",
-  "description": "Appliance error codes, makers' manuals, EU repair shops and recall checks. By ProductGuru.",
+  "description": "Broken appliance? Error code meaning, safe checks, maker's manual, EU repair shops, recall check",
   "version": "1.0.0",
   "websiteUrl": "https://repairbot.org",
+  "repository": {"url": "https://github.com/PROGU223/repairbot-mcp", "source": "github"},
   "icons": [{"src": "https://repairbot.org/apple-touch-icon.png", "mimeType": "image/png", "sizes": ["180x180"]}],
   "remotes": [{"type": "streamable-http", "url": "https://repairbot.org/mcp"}]
 }

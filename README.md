@@ -20,8 +20,9 @@ Two servers for two moments. Use **RepairBot** when an appliance is broken: code
 | `manual_lookup` | The maker's own manual or support page, by brand and model code; give a country code for that country's page where known. Links only. |
 | `repair_nearby` | Repair shops near a town or postcode in the 27 EU countries (OpenStreetMap and ADEME data). |
 | `recall_search` | Official recall notices by brand, category, issuing country or date. |
+| `energy_label` | EU energy label data for a brand and model code, from a copy of the European Commission's EPREL register, with a link to the official page. |
 
-All four only read. An unknown code is reported as unknown.
+All five only read. An unknown code is reported as unknown.
 
 ## Limits and safety
 
@@ -29,6 +30,7 @@ All four only read. An unknown code is reported as unknown.
 - RepairBot is not made, approved or endorsed by any appliance maker. Brand names belong to their owners.
 - Never bypass, bridge or reset a safety part and never remove a casing panel. Gas and mains-electrical faults need a qualified technician.
 - An empty recall result is not a safety guarantee. Coverage follows what each authority published.
+- Energy label values are the supplier's own entries in the EU register. The label on the product and the official EPREL page decide.
 - Repair shop entries are not endorsements.
 - Fair use: up to 20 lookups a minute (then a short pause) and 200 a day per client on this server.
 

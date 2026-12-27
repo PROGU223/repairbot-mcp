@@ -1,6 +1,6 @@
 {
   "name": "repairbot-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Broken appliance? Look up the error code, the checks the maker's manual gives, the maker's own manual, an EU repair shop and official recalls. Read-only, no account.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {

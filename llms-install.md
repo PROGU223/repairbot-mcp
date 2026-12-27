@@ -27,7 +27,7 @@ Add this entry to `cline_mcp_settings.json` (MCP Servers, Configure) and keep an
 
 ## Check that it works
 
-The server has four read-only tools: `repair_help`, `manual_lookup`, `repair_nearby`, `recall_search`.
+The server has five read-only tools: `repair_help`, `manual_lookup`, `repair_nearby`, `recall_search`, `energy_label`.
 Call `repair_help` with `brand` "LG", `error_code` "OE", `appliance` "washer": the answer says that the washer is not draining, or draining too slowly.
 
 Fair use: 20 lookups a minute and 200 a day per client.

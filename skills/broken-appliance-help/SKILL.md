@@ -12,6 +12,7 @@ description: Use when a household appliance is broken or shows an error code or 
 4. **Manual wanted, or the code is unknown** -> `manual_lookup` with `brand` and the model code from the rating plate.
 5. **A technician is needed** -> `repair_nearby` with `city`, or `postcode` and two-letter `country` (27 EU countries).
 6. **Recall check** -> `recall_search` with `brand`. A brand list can be incomplete.
+7. **Energy class or label data of a named model** -> `energy_label` with `brand` and the model code. Show the official EPREL link; the label on the product decides.
 
 ## Rules for the answer
 - Say `safety_warning` before any step from `safe_checks`, and do not shorten its stop conditions.

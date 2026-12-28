@@ -8,7 +8,13 @@ RepairBot is a **remote** MCP server. There is nothing to clone, build or instal
 
 ## Cline
 
-Add this entry to `cline_mcp_settings.json` (MCP Servers, Configure) and keep any existing servers:
+**Cline command line (3.x):** run this one command, nothing else is needed:
+
+```
+cline mcp add repairbot https://repairbot.org/mcp --transport streamableHttp --yes
+```
+
+**Cline in VS Code or another editor:** add this entry to `cline_mcp_settings.json` (MCP Servers, Configure) and keep any existing servers:
 
 ```json
 {

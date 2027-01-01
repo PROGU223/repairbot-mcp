@@ -1,0 +1,6 @@
+title: RepairBot for developers
+description: Free MCP server that lets an AI assistant explain appliance error codes, no key needed
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
